@@ -1,5 +1,7 @@
 # QimiAPI
 
+感谢https://vsllm.com 的赞助
+
 一个基于 Node.js 开发的免费开源 OpenAPI 集合。
 
 ## 背景
