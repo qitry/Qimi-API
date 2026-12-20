@@ -2,7 +2,7 @@
   "name": "qimi-api",
   "version": "1.0.0",
   "description": "基于 Node.js/TypeScript 开发、符合 OpenAPI 规范的免费 API 服务集合",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "packageManager": "yarn@1.22.22",
   "scripts": {
     "dev": "tsx watch src/app.ts",
